@@ -4,7 +4,7 @@ Technický web pro ESP32-C3, ESP32-S3, T-Beam, T3-S3, EPD47, LoRa a MQTT.
 
 ## Lokální spuštění
 
-Projekt používá Node.js, nikoliv Python, takže není potřeba `venv`.
+Projekt1 používá Node.js, nikoliv Python, takže není potřeba `venv`.
 
 Požadavky:
 
